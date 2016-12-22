@@ -18,3 +18,24 @@ echo "# wtest" >> README.md
 
 …or import code from another repository
 You can initialize this repository with code from a Subversion, Mercurial, or TFS project.
+
+clone:
+1. git clone git@github.com:wdingbox/wtest.git clonedir
+
+2. cd clonedir
+
+3. git branch ttt
+
+4. git checkout ttt
+
+5. (modify)
+
+6. git add *
+
+7. git commit -a -m "modify"
+
+6. git checkout master
+
+7. git merge ttt
+
+8. git push
