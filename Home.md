@@ -46,15 +46,20 @@ You can initialize this repository with code from a Subversion, Mercurial, or TF
 
 
 Issues:
+
 weiding15s-MBP:ham12 weiding$ git push
+
 remote: Permission to wdingbox/ham12.git denied to wdingsoft.
+
 fatal: unable to access 'https://github.com/wdingbox/ham12.git/': The requested URL returned error: 403
 
 
 
 
 Solution:
+
 weiding15s-MBP:.git weiding$ more config 
+
 [core]
         repositoryformatversion = 0
         filemode = true
@@ -72,6 +77,7 @@ weiding15s-MBP:.git weiding$ more config
 
 
 old config:
+
         url = https://github.com/wdingbox/ham12.git
 
 
