@@ -40,3 +40,40 @@ You can initialize this repository with code from a Subversion, Mercurial, or TF
 7. git merge ttt
 
 8. git push
+
+<hr>
+
+
+
+Issues:
+weiding15s-MBP:ham12 weiding$ git push
+remote: Permission to wdingbox/ham12.git denied to wdingsoft.
+fatal: unable to access 'https://github.com/wdingbox/ham12.git/': The requested URL returned error: 403
+
+
+
+
+Solution:
+weiding15s-MBP:.git weiding$ more config 
+[core]
+        repositoryformatversion = 0
+        filemode = true
+        bare = false
+        logallrefupdates = true
+        ignorecase = true
+        precomposeunicode = true
+[remote "origin"]
+        url = https://wdingbox:3edcfdsa@github.com/wdingbox/ham12.git
+        fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+        remote = origin
+        merge = refs/heads/master
+
+
+
+old config:
+        url = https://github.com/wdingbox/ham12.git
+
+
+
+
